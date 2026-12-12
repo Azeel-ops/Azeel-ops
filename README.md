@@ -1,1 +1,359 @@
+<!-- ============================================================= -->
+<!--  Azeel Mohamed A — GitHub Profile README                       -->
+<!--  Repo: Azeel-ops/Azeel-ops                                     -->
+<!-- ============================================================= -->
 
+<div align="center">
+
+# 👋 Hi, I'm Azeel Mohamed A
+
+### 3rd Year B.Tech AI & Data Science Student | Aspiring AI Engineer
+
+**AI • Machine Learning • Deep Learning • Python • DSA • Generative AI • Real-World Projects**
+
+I'm a 3rd-year student building real-world AI projects while strengthening my programming, DSA, and AI engineering skills.
+I'm also exploring AI-assisted website building as an entrepreneurial skill.
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Azeel--ops-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azeel-ops)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Azeel-Mohamed)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azeelmd0827@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Azeel-ops&label=Profile%20Views&color=0e75b6&style=flat)
+
+</div>
+
+---
+
+## 📌 Profile Highlights
+
+| | |
+|---|---|
+| 🎯 **Focus** | AI Engineering |
+| 💻 **Building** | AI-powered applications |
+| 🧠 **Learning** | Python DSA • ML • DL • Generative AI |
+| 🌐 **Exploring** | AI-assisted website development |
+| 🇩🇪 **Language** | German A1 (Completed) |
+| 🎓 **Education** | B.Tech AI & Data Science (Expected June 2028) |
+
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 3rd-year **B.Tech Artificial Intelligence & Data Science** student, working toward becoming an **AI Engineer**
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**
+- 🐍 Learning **Python and DSA** for technical interviews and placements
+- 🏗️ Building **real-world AI projects** and exploring **Generative AI**
+- 🌐 Building websites using **AI-assisted development tools**
+- ☕ Learning **Java**
+- 🇩🇪 Completed **German A1**
+- 🏆 **Vice President** of the CSE (AI) Student Association
+- 💡 Interested in turning technical skills into real-world solutions
+
+---
+
+## 🚀 What I'm Currently Working On
+
+- 📁 Building my GitHub portfolio
+- 🧩 Learning Python DSA and solving LeetCode problems
+- 🤖 Developing AI/ML projects
+- 🧠 Exploring Deep Learning and Generative AI
+- 📈 Improving my AI engineering skills
+- ⚙️ Building AI-powered applications
+- 🌐 Exploring AI-assisted website development
+- 💼 Preparing for remote paid/stipend internship opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+> Learning / building with these tools. No expert claims, just steady progress.
+
+### 💻 Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java_(Learning)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### 🤖 AI & Data Science
+![AI](https://img.shields.io/badge/Artificial_Intelligence-0A66C2?style=for-the-badge)
+![ML](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![DL](https://img.shields.io/badge/Deep_Learning-6A1B9A?style=for-the-badge)
+![DS](https://img.shields.io/badge/Data_Science-2E7D32?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative_AI-D81B60?style=for-the-badge)
+
+### 🌐 Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 🧠 Problem Solving
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-455A64?style=for-the-badge)
+![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving_Fundamentals-37474F?style=for-the-badge)
+
+---
+
+## 🌟 Featured Projects
+
+### 🏏 CricVision AI
+
+| Project | Description | Tech Stack | Status |
+|---|---|---|---|
+| **CricVision AI** | An AI-powered cricket analytics platform designed to combine cricket data, analytics, prediction, and interactive decision-support features. | FastAPI • React • Vite • PostgreSQL • Cricket data API • AI/ML concepts | 🚧 Active Development |
+
+**Feature areas:**
+
+| 📊 Analytics | 🔮 Prediction & Simulation | 🤖 Decision Support |
+|---|---|---|
+| Cricket statistics | Match prediction | Best Playing XI |
+| Team analysis | Win probability | Fantasy XI |
+| Player analysis | Batting-order simulation | AI Chat Assistant |
+| Venue-based analysis | Bowler selection scenarios | What-If Simulator |
+| Live/future cricket data support *(ongoing direction)* | Target / overs / wickets scenarios | |
+
+---
+
+### ⚖️ JusticeAI
+
+| Project | Description | Focus Areas | Status |
+|---|---|---|---|
+| **JusticeAI — AI Legal Translator for Low-Income Citizens** | An AI-powered concept designed to make legal information easier for ordinary citizens to understand. | AI-powered legal assistance • Legal document understanding • Image/document scanning • Legal text simplification • Accessible legal information • AI backend development | 🚧 Project / Development |
+
+> ⚠️ JusticeAI is a learning project. It is **not** a source of legal accuracy or professional legal advice.
+
+---
+
+## 🧠 Generative AI / Deep Learning Exploration
+
+> 🔬 **Status: Exploration / Project Ideas / Learning Areas** (not completed projects)
+
+| Area | Status |
+|---|---|
+| 🎨 Text-to-image generation using diffusion models | 🔍 Exploring |
+| 🖼️ Image generation | 🔍 Exploring |
+| 🩹 Image inpainting | 🔍 Exploring |
+| 🎵 AI music generation | 💡 Project idea |
+| ✨ Generative AI applications | 📚 Learning |
+
+---
+
+## 🌐 AI-Assisted Website Building
+
+I'm exploring AI-assisted development tools to build websites for **small businesses and organizations**, as an emerging technical and entrepreneurial skill.
+
+| Area | Area |
+|---|---|
+| 🧱 Website development | 🎨 UI/UX |
+| 🤖 AI-assisted coding | 📱 Responsive design |
+| 🚀 Deployment | 🌍 Domain and hosting |
+| 🤝 Client-oriented website creation | 💼 Business-oriented digital solutions |
+
+---
+
+## 📚 Currently Learning
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+### 🐍 Python
+- Python fundamentals
+- Problem solving
+- DSA
+- LeetCode
+
+</td>
+<td valign="top" width="33%">
+
+### 🧠 AI
+- Machine Learning
+- Deep Learning
+- Generative AI
+- AI Engineering
+
+</td>
+<td valign="top" width="33%">
+
+### ☕ Java
+- Java fundamentals
+- Programming for software engineering preparation
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+
+### 🌐 Development
+- React
+- FastAPI
+- PostgreSQL
+- Git / GitHub
+- Deployment
+
+</td>
+<td valign="top" width="33%">
+
+### 🇩🇪 German
+- **German A1 — Completed**
+
+</td>
+<td></td>
+</tr>
+</table>
+
+---
+
+## 🧩 DSA & LeetCode
+
+**Currently strengthening Python DSA and problem-solving skills for placements and technical interviews.**
+
+**Topics I'm practicing:**
+
+- Arrays
+- Lists
+- Prefix sums
+- Pivot index
+- Searching
+- Basic algorithmic problem solving
+- LeetCode problems
+
+---
+
+## 🏆 Leadership
+
+**Vice President — CSE (AI) Student Association**
+
+---
+
+## 🎓 Education
+
+| Degree | Year | Expected Graduation |
+|---|---|---|
+| **B.Tech — Artificial Intelligence & Data Science** | 3rd Year Student | June 2028 |
+
+---
+
+## 🌍 Languages
+
+- English
+- Tamil
+- German — A1 Completed
+
+---
+
+<!-- ===== GITHUB ANALYTICS =====
+     These use third-party services. If one goes down, delete its block. -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Azeel-ops&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Azeel-ops&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=Azeel-ops&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<!-- ===== CONTRIBUTION GRAPH (easy to remove: delete this whole block) ===== -->
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Azeel-ops&theme=tokyo-night&hide_border=true)
+
+</div>
+
+---
+
+<!-- ===== CONTRIBUTION SNAKE (easy to remove: delete this whole block) =====
+     Only works after you add the workflow below to this repo. -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azeel-ops/Azeel-ops/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Azeel-ops/Azeel-ops/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Azeel-ops/Azeel-ops/output/github-snake.svg" />
+</picture>
+
+</div>
+
+<details>
+<summary><b>⚙️ Snake setup (required, delete this block after setup)</b></summary>
+
+<br>
+
+The snake image does **not** appear automatically. Do this once:
+
+1. In the repo `Azeel-ops/Azeel-ops`, create the file `.github/workflows/snake.yml` with:
+
+```yaml
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # runs every day
+  workflow_dispatch:       # allows manual run
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+2. Go to **Actions → Generate Snake → Run workflow** and wait for it to finish.
+3. The `output` branch will be created automatically and the snake will appear above.
+
+</details>
+
+---
+
+## 🔗 Connect With Me
+
+| Platform | Link |
+|---|---|
+| 🐙 **GitHub** | [github.com/Azeel-ops](https://github.com/Azeel-ops) |
+| 💼 **LinkedIn** | [linkedin.com/in/Azeel-Mohamed](https://www.linkedin.com/in/Azeel-Mohamed) |
+| 📧 **Email** | [azeelmd0827@gmail.com](mailto:azeelmd0827@gmail.com) |
+
+<div align="center">
+
+<br>
+
+**3rd-year AI & Data Science student building real AI projects, strengthening DSA, and developing AI engineering skills.**
+
+*Open to remote paid/stipend internship opportunities.*
+
+</div>
