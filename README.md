@@ -101,6 +101,8 @@ I'm also exploring AI-assisted website building as an entrepreneurial skill.
 
 ### 🏏 CricVision AI
 
+[![Source Code](https://img.shields.io/badge/Source_Code-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azeel-ops/CricVision-AI)
+
 | Project | Description | Tech Stack | Status |
 |---|---|---|---|
 | **CricVision AI** | An AI-powered cricket analytics platform designed to combine cricket data, analytics, prediction, and interactive decision-support features. | FastAPI • React • Vite • PostgreSQL • Cricket data API • AI/ML concepts | 🚧 Active Development |
