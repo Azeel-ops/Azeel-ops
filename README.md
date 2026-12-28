@@ -144,11 +144,25 @@ I'm also exploring AI-assisted website building as an entrepreneurial skill.
 
 ---
 
-### ⚖️ JusticeAI
+### ⚖️ JusticeAI — AI Legal Translator & Assistant
 
-| Project | Description | Focus Areas | Status |
+[![Source Code](https://img.shields.io/badge/Source_Code-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azeel-ops/JusticeAI)
+[![Deploy](https://img.shields.io/badge/Deploy-Render_Ready-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://github.com/Azeel-ops/JusticeAI#-deploy-on-render-free-tier)
+
+> Built with **Demo Mode** (works immediately with no API key) + optional **Bring Your Own Gemini API Key** (gemini-3.8-flash via google-genai) and ready for single-service Docker/Render deployment.
+
+| Project | Description | Tech Stack | Status |
 |---|---|---|---|
-| **JusticeAI — AI Legal Translator for Low-Income Citizens** | An AI-powered concept designed to make legal information easier for ordinary citizens to understand. | AI-powered legal assistance • Legal document understanding • Image/document scanning • Legal text simplification • Accessible legal information • AI backend development | 🚧 Project / Development |
+| **JusticeAI — AI Legal Translator for Low-Income Citizens** | An AI-powered legal assistant that explains Indian law (including **BNS / BNSS 2023**), scans legal PDFs and photographed notices, and translates confusing legal jargon into plain language. | Python • Flask • React 19 • Vite • Tailwind CSS • Google Gemini (google-genai) • PyMuPDF • Docker • Render | [📦 View Source Code](https://github.com/Azeel-ops/JusticeAI) |
+
+**Feature areas:**
+
+| 🎙️ Accessible Legal Chat | 📸 Document & Image Scanner | 🌐 Plain-Language Translator |
+|---|---|---|
+| Indian law Q&A (IPC/CrPC + BNS/BNSS) | PDF, PNG/JPG/WEBP & TXT upload | Jargon → Simple English, Tamil & Hindi |
+| Voice input (STT) & read-aloud (TTS) | Auto-renders scanned PDFs for Gemini Vision | Term-by-term legal glossary |
+| Demo Mode + BYO Gemini key | Risk levels, red flags & .txt report | 1-click sample clauses & contracts |
+| Free legal aid shortcuts (15100) | 1-click sample legal documents | Practical next steps & warnings |
 
 > ⚠️ JusticeAI is a learning project. It is **not** a source of legal accuracy or professional legal advice.
 
