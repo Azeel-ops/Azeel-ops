@@ -122,6 +122,28 @@ I'm also exploring AI-assisted website building as an entrepreneurial skill.
 
 ---
 
+### 🤖 J.A.R.V.I.S. — Personal AI Assistant
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://jarvis-ai-assistant-u9nb.onrender.com)
+[![Source Code](https://img.shields.io/badge/Source_Code-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azeel-ops/JARVIS-AI-Assistant)
+
+> Live interactive web demo with **Demo Mode** (no API key needed) + optional **Bring Your Own Gemini API Key** *(free-tier server may take ~50s to wake up after 15 min idle)*.
+
+| Project | Description | Tech Stack | Status |
+|---|---|---|---|
+| **J.A.R.V.I.S. AI Assistant** | A personal AI assistant combining conversational Gemini AI, live DuckDuckGo web search, voice input/output, personal memory, task management, and coding assistance — available as both a web demo and a Windows desktop/CLI app. | Python • FastAPI • Google Gemini API • DuckDuckGo Search • Web Speech API • SQLite • Tkinter • Render | [🚀 Click to view Live Demo](https://jarvis-ai-assistant-u9nb.onrender.com) |
+
+**Feature areas:**
+
+| 🎙️ Voice & Chat | 🌐 Live Web Search | 🧠 Memory, Tasks & Code |
+|---|---|---|
+| Conversational AI assistant | Real-time DuckDuckGo search | Personal memory (`/remember`, `/find`) |
+| Browser mic input (STT) | Auto-detects current-events queries | Task manager (`/addtask`, `/done`) |
+| Spoken replies (TTS) | Clickable source citations | Dedicated coding mode (`/code`) |
+| Demo Mode + BYO Gemini key | Windows GUI & CLI versions | Isolated browser `localStorage` |
+
+---
+
 ### ⚖️ JusticeAI
 
 | Project | Description | Focus Areas | Status |
