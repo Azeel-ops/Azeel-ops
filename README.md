@@ -101,11 +101,14 @@ I'm also exploring AI-assisted website building as an entrepreneurial skill.
 
 ### 🏏 CricVision AI
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://cricvision-ai.onrender.com)
 [![Source Code](https://img.shields.io/badge/Source_Code-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azeel-ops/CricVision-AI)
+
+> Live on **22,479** historical cricket matches & **14,800+** players *(free-tier server may take ~50s to wake up after 15 min idle)*.
 
 | Project | Description | Tech Stack | Status |
 |---|---|---|---|
-| **CricVision AI** | An AI-powered cricket analytics platform designed to combine cricket data, analytics, prediction, and interactive decision-support features. | FastAPI • React • Vite • PostgreSQL • Cricket data API • AI/ML concepts | 🚧 Active Development |
+| **CricVision AI** | An AI-powered cricket analytics platform designed to combine cricket data, analytics, prediction, and interactive decision-support features. | FastAPI • React • Vite • PostgreSQL • Neon • Render • AI/ML concepts | 🚀 Live |
 
 **Feature areas:**
 
