@@ -166,6 +166,27 @@ I'm also exploring AI-assisted website building as an entrepreneurial skill.
 
 > ⚠️ JusticeAI is a learning project. It is **not** a source of legal accuracy or professional legal advice.
 
+### 🚚 RouteIQ AI — Delivery Delay Predictor & Smart Route Assistant
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://azeel-ops.github.io/RouteIQ-AI/)
+[![Source Code](https://img.shields.io/badge/Source_Code-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azeel-ops/RouteIQ-AI)
+
+> Works on both **phone and laptop** (installable PWA) with **real Indian roads (OpenStreetMap + OSRM)**, live city weather, **Google Maps navigation**, and an **offline ML engine** trained on 6,000 orders.
+
+| Project | Description | Tech Stack | Status |
+|---|---|---|---|
+| **RouteIQ AI — Delivery Delay Predictor & Smart Route Assistant** | An AI-powered last-mile delivery app inspired by Swiggy/Zomato/Amazon India that predicts late deliveries early, explains why delays happen, recommends concrete fixes, and routes drivers along real Indian streets across 5 cities. | Python • NumPy • SciPy • React 19 • TypeScript • Vite • Tailwind CSS • Recharts • Leaflet • OSRM • GitHub Pages | [🚀 Click to view Live Demo](https://azeel-ops.github.io/RouteIQ-AI/) |
+
+**Feature areas:**
+
+| 🗺️ Live Track & Best Route | ⏱️ Check ETA & Delay Shield | 🛡️ Separate Admin Panel |
+|---|---|---|
+| 5 Indian cities (Bengaluru, Mumbai, Chennai, Hyderabad, Delhi NCR) | 80% Conformal arrival range & clock ETA | Ops overview, ₹ refunds saved & live dispatch help |
+| Real OpenStreetMap + OSRM roads & 2-opt multi-stop tours | Time-Travel Best-Time dispatch advisor | IPL Match / Monsoon Flood / Diwali Rush shock simulator |
+| Live Open-Meteo weather & 1-tap Google Maps navigation | English, Hinglish, Kannada & Tamil WhatsApp alerts | ML Lab (ROC, Calibration, ₹ cost optimizer) & CSV scorer |
+
+> 🔐 **Admin Panel Demo Login:** `admin@routeiq.in` · Password: `RouteIQ@2026` *(demo gate for portfolio showcase)*
+
 ---
 
 ## 🧠 Generative AI / Deep Learning Exploration
