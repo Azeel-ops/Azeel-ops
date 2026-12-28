@@ -146,14 +146,14 @@ I'm also exploring AI-assisted website building as an entrepreneurial skill.
 
 ### ⚖️ JusticeAI — AI Legal Translator & Assistant
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://justice-ai-65sn.onrender.com)
 [![Source Code](https://img.shields.io/badge/Source_Code-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azeel-ops/JusticeAI)
-[![Deploy](https://img.shields.io/badge/Deploy-Render_Ready-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://github.com/Azeel-ops/JusticeAI#-deploy-on-render-free-tier)
 
-> Built with **Demo Mode** (works immediately with no API key) + optional **Bring Your Own Gemini API Key** (gemini-3.8-flash via google-genai) and ready for single-service Docker/Render deployment.
+> Live interactive web app with **Demo Mode** (no API key needed) + optional **Bring Your Own Gemini API Key** (gemini-3.8-flash via google-genai) *(free-tier server may take ~50s to wake up after 15 min idle)*.
 
 | Project | Description | Tech Stack | Status |
 |---|---|---|---|
-| **JusticeAI — AI Legal Translator for Low-Income Citizens** | An AI-powered legal assistant that explains Indian law (including **BNS / BNSS 2023**), scans legal PDFs and photographed notices, and translates confusing legal jargon into plain language. | Python • Flask • React 19 • Vite • Tailwind CSS • Google Gemini (google-genai) • PyMuPDF • Docker • Render | [📦 View Source Code](https://github.com/Azeel-ops/JusticeAI) |
+| **JusticeAI — AI Legal Translator for Low-Income Citizens** | An AI-powered legal assistant that explains Indian law (including **BNS / BNSS 2023**), scans legal PDFs and photographed notices, and translates confusing legal jargon into plain language. | Python • Flask • React 19 • Vite • Tailwind CSS • Google Gemini (google-genai) • PyMuPDF • Docker • Render | [🚀 Click to view Live Demo](https://justice-ai-65sn.onrender.com) |
 
 **Feature areas:**
 
