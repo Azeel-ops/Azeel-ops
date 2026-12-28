@@ -108,7 +108,7 @@ I'm also exploring AI-assisted website building as an entrepreneurial skill.
 
 | Project | Description | Tech Stack | Status |
 |---|---|---|---|
-| **CricVision AI** | An AI-powered cricket analytics platform designed to combine cricket data, analytics, prediction, and interactive decision-support features. | FastAPI • React • Vite • PostgreSQL • Neon • Render • AI/ML concepts | 🚀 Live |
+| **CricVision AI** | An AI-powered cricket analytics platform designed to combine cricket data, analytics, prediction, and interactive decision-support features. | FastAPI • React • Vite • PostgreSQL • Neon • Render • AI/ML concepts | [🚀 Click to view Live Demo](https://cricvision-ai.onrender.com) |
 
 **Feature areas:**
 
